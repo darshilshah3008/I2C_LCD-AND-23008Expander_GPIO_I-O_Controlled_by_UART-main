@@ -17,7 +17,7 @@ C_SRCS += \
 ../nvic.c \
 ../tm4c123gh6pm_startup_ccs.c \
 ../uart0.c \
-../wait.c 
+E:/Pictures/GIT/I2C_UART/wait.c 
 
 C_DEPS += \
 ./I2C_UART_LCD.d \
@@ -72,6 +72,6 @@ C_SRCS__QUOTED += \
 "../nvic.c" \
 "../tm4c123gh6pm_startup_ccs.c" \
 "../uart0.c" \
-"../wait.c" 
+"E:/Pictures/GIT/I2C_UART/wait.c" 
 
 
